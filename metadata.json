@@ -1,0 +1,6 @@
+{
+  "name": "PersonaForge 3D",
+  "description": "Multi-agent creative studio for procedural character design and interactive 3D modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
